@@ -5,4 +5,4 @@ def _r1(v):
         return "eligible", ["R1.income_verified"]
     return "ineligible", ["R1.income_not_verified"]
 
-R1 = Rule(version="R1", required=("income_verified",), fn=_r1)
+R1 = Rule(version="R1", required=("income_verified",), fn=_r1, program_id="SYNTH-B")
